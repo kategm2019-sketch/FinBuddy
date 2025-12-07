@@ -1,0 +1,2 @@
+# FinBuddy
+AI Financial Assistant
